@@ -1,0 +1,84 @@
+ * {
+     box-sizing: border-box;
+     font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif
+ }
+
+ body {
+     margin: 3px;
+ }
+
+ .first {
+     display: flex;
+     justify-content: space-between;
+     height: 30px;
+ }
+
+ .time,
+ .title {
+     width: 50%;
+ }
+
+ .time {
+     padding-top: 4px;
+ }
+
+ .title {
+     display: flex;
+     justify-content: center;
+     align-items: center;
+ }
+
+ .second {
+     display: flex;
+     justify-content: space-around;
+     background-color: rgb(107, 243, 243);
+ }
+
+ .name,
+ .links {
+     width: 50%;
+ }
+
+ .links {
+     padding-top: 25px;
+ }
+
+ .name {
+     padding-left: 2px;
+ }
+
+ a {
+     text-decoration: none;
+     padding: 20px;
+ }
+
+ .one {
+     display: grid;
+     grid-template-columns: 60% 40%;
+ }
+
+ .first-two,
+ .second-one,
+ .third-two {
+     display: flex;
+     justify-content: center;
+     align-items: center;
+ }
+
+ .two {
+     display: grid;
+     grid-template-columns: 40% 60%;
+ }
+
+ .first-two {
+     padding-bottom: 20px;
+ }
+
+ .three {
+     display: grid;
+     grid-template-columns: 60% 40%;
+ }
+
+ main {
+     width: 100vw;
+ }
